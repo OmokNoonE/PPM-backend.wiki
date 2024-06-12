@@ -95,6 +95,49 @@ PL권한 테이블
 
 </details>
 
+<details>
+<summary>24.05.22</summary>
+
+```
+토큰
+- 회원 관리를 위한 토큰 테이블 추가
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/da43465d-0d4c-46d2-8ce8-a0d01d92ddf1"  width="30%" height="30%"/>
+
+```
+발신
+- 알림 기능 설계로 인한 속성 변경
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/c0642392-59e6-4c95-8d70-24d24940dfe2"  width="50%" height="50%"/>
+
+```
+알림
+- 알림 기능 설계로 인한 속성 변경
+
+카카오톡 템플릿, 이메일 템플릿
+- - 알림 기능 설계로 인한 템플릿 테이블 제거
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/8f3f1a52-3796-4109-a8bd-7dbf214e71cb"  width="50%" height="50%"/>
+
+```
+역할, PL 권한
+- 역할 및 권한 처리 기능 설계로 인한 테이블 수정 및 삭제
+
+구성원
+- 역할 테이블 삭제로 인한 구성원 역할 ID 속성 삭제
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/9ee0ccbe-3558-4ae1-bb27-3cb391b2563a"  width="50%" height="50%"/>
+
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/f609d2db-1502-4e94-a5e5-e59612d22cf4)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/572f1920-a100-4904-b163-2fb96e430a88)
+
+
+</details>
 
 # MongoDB
 ### 도입 배경
