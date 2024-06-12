@@ -1,1 +1,1 @@
-# Spring Security
+# Redis를 사용하지 않게 된 이유
