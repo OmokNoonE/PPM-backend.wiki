@@ -12,7 +12,7 @@
 </details>
 
 <details>
-<summary>24.05.07</summary>
+<summary>24.05.03</summary>
 
 ```
 알림
@@ -27,6 +27,22 @@
 
 </details>
 
+<details>
+<summary>24.05.07</summary>
+
+```
+프로젝트
+- 프로젝트 생성일시, 수정일시 추가
+
+일정
+- 일정 생성일시, 수정일시 추가
+
+```
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/03c54158-199a-4cf4-a582-49fbab09a332)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/873455c0-0111-42d8-a98d-6014cdc3f11a)
+
+</details>
 
 <details>
 <summary>24.05.08</summary>
@@ -43,14 +59,21 @@
 - 회원(employee)테이블의 이름과 비밀번호의 길이, 컬럼명이 뒤바뀐 오류 수정
 ```
 
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/f33f2a42-4fd1-4964-b262-f3da6b2f8381)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/c01e2bbe-5c1d-4b5c-8ee9-1e4deb48990d)
+
+
 </details>
 
 <details>
-<summary>24.05.09</summary>
+<summary>24.05.10</summary>
 
 ```
 전체
 - 공통코드를 제외한 PK가 INTEGER인 모든 테이블에 AUTO_INCREMENT 적용
+
+공통코드(프로젝트 상태)
+- 공통코드(프로젝트 상태)에서 '임시', '실행' 상태 삭제
 
 휴일 테이블
 - 휴일 삭제 일시를 제외한 모든 속성에 NotNull 부여
@@ -64,8 +87,11 @@
 PL권한 테이블
 - 인조키(PK) 추가
 - PL권한 테이블의 테이블명 변경 (project_lead_permission -> pl_permission)
-
 ```
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/ee593249-f0e0-4fdd-8830-177f83da1a07)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/3e9eb4b1-22ad-4168-92ae-5d57cc19beea)
+
 
 </details>
 
