@@ -1,4 +1,4 @@
-### Amazon EKS(Elastic Kubernetes Service)란?<br>
+### Amazon EKS(Elastic Kubernetes Service)<br>
 > Amazon EKS(Elastic Kubernetes Service)는 AWS에서 제공하는 완전 관리형 Kubernetes 서비스입니다. Kubernetes는 컨테이너화된 애플리케이션의 배포, 관리, 확장 등을 자동화하는 오픈 소스 오케스트레이션 도구이며, EKS는 이를 AWS 클라우드 환경에서 쉽게 사용할 수 있도록 지원합니다.
 
 
