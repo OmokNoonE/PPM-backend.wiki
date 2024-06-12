@@ -2,6 +2,33 @@
 
 ## Patch Note
 <details>
+<summary>24.05.02</summary>
+
+### DB 초안 완성
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/c9a03bf6-5991-4135-ae43-ba37789136e5)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/ee6055c5-b90a-4a94-8730-8450e8efc5fa)
+
+</details>
+
+<details>
+<summary>24.05.07</summary>
+
+```
+알림
+- 카카오톡, 이메일 기능 도입으로 인한 **템플릿 테이블 추가**
+
+일정
+- 일정에 필요한 **업무 테이블 추가**
+```
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/5a03a646-81c7-4911-a960-c70cb470615a)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/273e2445-ded6-4359-825d-dd0209e0b05b)
+
+</details>
+
+
+<details>
 <summary>24.05.08</summary>
 
 ```
