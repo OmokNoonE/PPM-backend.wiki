@@ -117,7 +117,7 @@ PL권한 테이블
 - 알림 기능 설계로 인한 속성 변경
 
 카카오톡 템플릿, 이메일 템플릿
-- - 알림 기능 설계로 인한 템플릿 테이블 제거
+- 알림 기능 설계로 인한 템플릿 테이블 제거
 ```
 
 <img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/8f3f1a52-3796-4109-a8bd-7dbf214e71cb"  width="50%" height="50%"/>
