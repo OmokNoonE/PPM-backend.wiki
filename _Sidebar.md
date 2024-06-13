@@ -8,17 +8,17 @@
 - [MariaDB](./DB/mariadb)
 - [MongoDB](./DB/mongodb)
 
-### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566778017/noticon/ytjm1rralodyhvuggrpu.png" width="20"> Backend
+### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566778017/noticon/ytjm1rralodyhvuggrpu.png" width="22"> Backend
 - [SMTP](./Backend/smtp)
 - [Spring Security](./Backend/spring-security)
 - [권한 확인](./Backend/권한-확인)
 - [전역 예외 처리](./Backend/전역-예외-처리)
 
-### <img src="https://github.com/OmokNoonE/PPM-backend/assets/64572078/489a810b-8944-4070-a327-5a78a18abfbf" width="20"> Frontend
+### <img src="https://github.com/OmokNoonE/PPM-backend/assets/64572078/489a810b-8944-4070-a327-5a78a18abfbf" width="22"> Frontend
 - [Handsontable](./Frontend/handsontable)
 - [Toast UI](./Frontend/toast-ui)
 - [오픈소스](./Frontend/오픈소스)
 
-### ☁️ DevOps
+### <img src="https://github.com/OmokNoonE/PPM-backend/assets/64572078/f64642dd-a5c7-4d8f-bdd5-367909b5f5af" width="22"> DevOps
 - [Jenkins](./DevOps/CI)
 - [ArgoCD](./DevOps/CD)
