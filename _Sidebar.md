@@ -6,7 +6,7 @@
 
 ### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567061412/noticon/lzcrj8bbwgu55lddwiz6.png" width="22"> DB
 - <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566920129/noticon/r9gn1ilil1r8ar4w59dj.png" width="18"> [MariaDB](./MariaDB)
-- <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1581824691/noticon/hmvqgvug8zl7etwmabuq.png" width="18"> [MongoDB](./DB/mongodb)
+- <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1581824691/noticon/hmvqgvug8zl7etwmabuq.png" width="18"> [MongoDB](./MongoDB)
 
 ### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566778017/noticon/ytjm1rralodyhvuggrpu.png" width="22"> Backend
 - [SMTP](./Backend/smtp)
