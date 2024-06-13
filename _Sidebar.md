@@ -8,7 +8,7 @@
 - [MariaDB](./DB/mariadb)
 - [MongoDB](./DB/mongodb)
 
-### <img src="https://github.com/OmokNoonE/PPM-backend/assets/64572078/74b0edfb-c6ba-4f23-86e6-b333eb3348bb" width="20"> Backend
+### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566778017/noticon/ytjm1rralodyhvuggrpu.png" width="20"> Backend
 - [SMTP](./Backend/smtp)
 - [Spring Security](./Backend/spring-security)
 - [권한 확인](./Backend/권한-확인)
