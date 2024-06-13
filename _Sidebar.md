@@ -15,7 +15,7 @@
 - [전역 예외 처리](./Backend/전역-예외-처리)
 
 ### <img src="https://github.com/OmokNoonE/PPM-backend/assets/64572078/489a810b-8944-4070-a327-5a78a18abfbf" width="22"> Frontend
-- [Handsontable](./Handsontable)
+- <img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/2d5b6ec2-904d-4a02-a0b9-c6a41fecd666" alt="Handsontable" width="22">[Handsontable](./Handsontable)
 - [Toast UI](./Frontend/toast-ui)
 - [오픈소스](./Frontend/오픈소스)
 
