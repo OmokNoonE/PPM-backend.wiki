@@ -19,6 +19,6 @@
 - [Toast UI](./Frontend/toast-ui)
 - [오픈소스](./Frontend/오픈소스)
 
-### ☁ DevOps
+### ☁️ DevOps
 - [Jenkins](./DevOps/jenkins)
 - [ArgoCD](./DevOps/argocd)
