@@ -160,6 +160,56 @@ PL권한 테이블
 
 </details>
 
+<details>
+<summary>24.06.03</summary>
+
+```
+구성원
+- 구성원 권한 구분 속성명 수정 (project_member_role_name -> project_member_role_id)
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/cbd35665-b993-48e7-81b5-d76f234d7d5e"  width="80%" height="80%"/>
+
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/37e2aedb-14a9-41d6-b873-56738d0ad332)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/8ccd4ccb-2bc3-4fa1-95ea-3320751d2d73)
+
+</details>
+
+<details>
+<summary>24.06.04</summary>
+
+```
+알림
+- 알림 속성명 수정 (read -> mark_as_read)
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/7e82dec9-53d3-4caf-8010-0ec7f03f1ca3"  width="80%" height="80%"/>
+
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/89c800ab-d98d-42a6-b117-4773e2825b71)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/d7e942af-9496-45ce-903e-ece0ec30e5e7)
+
+
+</details>
+
+
+<details>
+<summary>24.06.09</summary>
+
+```
+회원
+- 관리자 추가로 인한 회원 역할 속성 추가
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/e8f5788b-f90f-4712-a8ab-87f0cfc6b24e"  width="15%" height="15%"/>
+
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/0f6e68d7-585b-46bb-ad31-ea439b5d4952)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/7db1fe6a-7402-40fc-b653-4f491ad23dcf)
+
+</details>
+
 
 # MongoDB
 ### 도입 배경
