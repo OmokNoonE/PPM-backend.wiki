@@ -1,12 +1,10 @@
-# MariaDB 
-
 <div align="center">
     <img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/0347d591-5f2d-4ef4-9290-6112a87fa445" alt="Example Image"/>
 </div>
 
 > MariaDB는 MySQL 데이터베이스 관리 시스템의 오픈 소스 대안으로, MySQL의 창시자들이 만든 데이터베이스 관리 시스템(DBMS)입니다. MariaDB는 높은 성능과 안정성, 확장성을 제공하며, 다양한 운영 체제와 플랫폼에서 사용할 수 있습니다.
 
-## 도입 이유
+# 도입 이유
 ### 1. 오픈 소스 및 비용 효율성<br>
 MariaDB는 오픈 소스로 제공되어 라이선스 비용이 없으며, 이로 인해 비용을 절감할 수 있습니다.
 
@@ -25,7 +23,7 @@ MariaDB는 강력한 보안 기능을 갖추고 있습니다. 데이터 암호�
 ### 6. 업계 인식과 신뢰도<br>
 MariaDB는 많은 기업에서 사용되고 있으며, 이미 업계에서 검증된 데이터베이스 시스템으로 인식되고 있습니다. 이는 신규 도입 시 안정성과 신뢰성을 보장받을 수 있는 요소가 됩니다.
 
-## Trigger
+# Trigger
 **데이터 무결성과 정합성**, 그리고 **효율적인 자원 관리**를 위하여 MariaDB 내 Trigger를 통해 데이터를 논리에 맞게 관리하였습니다.
 
 이에 따라 PPM ERP solution에는 다음과 같은 Trigger가 적용되어 있습니다.
@@ -35,7 +33,7 @@ MariaDB는 많은 기업에서 사용되고 있으며, 이미 업계에서 검�
 3. 사원 이름과 구성원 이름 갱신 Trigger
 
 
-## Patch Note
+# Patch Note
 <details>
 <summary>24.05.02</summary>
 
