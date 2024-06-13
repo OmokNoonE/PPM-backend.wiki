@@ -4,7 +4,7 @@
 - [Projects의 Filed 및 상태별 필수 작업](./Team/projects의-filed-및-상태별-필수-작업)
 - [스크럼 회의](./스크럼-회의)
 
-### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567061412/noticon/lzcrj8bbwgu55lddwiz6.png" width="22"> DB
+### <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1567061412/noticon/lzcrj8bbwgu55lddwiz6.png" width="22"> [DB](./DB)
 - <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1566920129/noticon/r9gn1ilil1r8ar4w59dj.png" width="18"> [MariaDB](./MariaDB)
 - <img src="https://noticon-static.tammolo.com/dgggcrkxq/image/upload/v1581824691/noticon/hmvqgvug8zl7etwmabuq.png" width="18"> [MongoDB](./MongoDB)
 
