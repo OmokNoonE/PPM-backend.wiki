@@ -14,7 +14,7 @@
 <details>
 <summary>24.05.02</summary>
 
-### DB 초안 완성
+- DB 초안 완성
 
 ![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/c9a03bf6-5991-4135-ae43-ba37789136e5)
 ![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/ee6055c5-b90a-4a94-8730-8450e8efc5fa)
