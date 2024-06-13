@@ -16,3 +16,16 @@ Handsontable은 Excel과 유사한 방식으로 데이터를 입력하고 편집
 3. **커스터마이징**<br> 
 Handsontable을 사용하여 자신의 웹 애플리케이션에 맞게 커스터마이징할 수 있습니다. 테마, 셀 스타일, 이벤트 핸들링 등을 자유롭게 조정할 수 있어 사용자 정의가 용이합니다.
 
+# 구성
+> PPM ERP Solution에서는 Handsontable을 일정 페이지에서 사용합니다.<br>
+이 페이지에서는 Handsontable의 다음 기능들을 활용하여 일정 정보를 효과적으로 표현합니다.
+
+<div align="center">
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/4cf282e8-98ea-46a3-93eb-94d193747831" alt="Handsontable" width="65%"></a>
+</div>
+
+1. _children 속성을 이용하여 부모-자식 일정을 구조적으로 표현하였습니다. 이를 통해 제공되는 확장/축소 버튼으로 사용자가 부모 일정만 볼 수 있도록 가시성을 높였습니다.
+2. renderer를 활용하여 일정에 필요한 버튼 기능을 구현하였고, 각 데이터의 특성에 맞게 가시성을 높여 정보를 명확하게 표현하였습니다.
+3. filter 기능을 활용하여 데이터 값을 기준으로 정렬하거나 선택된 항목만을 표시할 수 있도록 구현하였습니다.
+
+
