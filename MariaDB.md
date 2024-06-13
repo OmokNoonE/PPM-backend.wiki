@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/0347d591-5f2d-4ef4-9290-6112a87fa445" alt="Example Image"/>
+    <a href="https://mariadb.org/" rel="nofollow"><img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/0347d591-5f2d-4ef4-9290-6112a87fa445" alt="Example Image"/>
 </div>
 
 > MariaDB는 MySQL 데이터베이스 관리 시스템의 오픈 소스 대안으로, MySQL의 창시자들이 만든 데이터베이스 관리 시스템(DBMS)입니다. MariaDB는 높은 성능과 안정성, 확장성을 제공하며, 다양한 운영 체제와 플랫폼에서 사용할 수 있습니다.
