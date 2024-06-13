@@ -20,5 +20,5 @@
 - [오픈소스](./Frontend/오픈소스)
 
 ### ☁️ DevOps
-- [Jenkins](./DevOps/jenkins)
-- [ArgoCD](./DevOps/argocd)
+- [Jenkins](./DevOps/CI)
+- [ArgoCD](./DevOps/CD)
