@@ -1,5 +1,14 @@
 # MariaDB 
 
+## Trigger
+- 데이터 무결성과 정합성, 그리고 효율적인 자원 관리를 위하여 MariaDB 내 Trigger를 통해 논리에 맞는 데이터 상태를 유지하였습니다.
+- PPM ERP solution에는 다음과 같은 Trigger가 적용되어 있습니다.
+
+1. 업무 현황에 따른 일정 진행률 갱신 Trigger
+2. 부모 일정의 깊이에 따른 일정의 깊이 갱신 및 설정 Trigger
+3. 사원 이름과 구성원 이름 갱신 Trigger
+
+
 ## Patch Note
 <details>
 <summary>24.05.02</summary>
