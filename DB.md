@@ -1,5 +1,9 @@
 # MariaDB 
 
+<div align="center">
+    <img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/0347d591-5f2d-4ef4-9290-6112a87fa445" alt="Example Image"/>
+</div>
+
 ## Trigger
 **데이터 무결성과 정합성**, 그리고 **효율적인 자원 관리**를 위하여 MariaDB 내 Trigger를 통해 데이터를 논리에 맞게 관리하였습니다.
 
