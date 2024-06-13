@@ -139,6 +139,28 @@ PL권한 테이블
 
 </details>
 
+<details>
+<summary>24.05.31</summary>
+
+```
+구성원
+- 구성원 참조 시, 사원 이름을 빈번히 사용하므로, 해당 테이블에 이름 속성 추가
+
+권한
+- 권한 역할명 -> 권한 구분으로 변경
+- 권한 공통코드를 PM, PL, 참여자에서 PM, PL, PA로 변경
+- 권한을 구성원 내부에 속성으로서 추가함에 따라, 권한 테이블 삭제
+```
+
+<img src="https://github.com/OmokNoonE/PPM-backend/assets/118791747/7c6bb2c7-4376-46cf-8401-ee63a8b081f3"  width="50%" height="50%"/>
+
+
+![주제영역1_LOG](https://github.com/OmokNoonE/PPM-backend/assets/118791747/59a589b1-7879-4d2b-94fc-669545059fef)
+![주제영역1_PHY_MYSQL](https://github.com/OmokNoonE/PPM-backend/assets/118791747/aa6b00a6-64f0-442e-a262-bf75095d9068)
+
+</details>
+
+
 # MongoDB
 ### 도입 배경
 데이터 가시성을 위해 대시보드에 각 프로젝트의 상태를 그래프로 시각화하기로 결정했습니다. <br>
